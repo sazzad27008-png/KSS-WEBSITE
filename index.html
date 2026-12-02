@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KH. SAZZAD HOSSAIN</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+ background:#080b12;
+ color:#f2eee5;
+ font-family:Arial,sans-serif;
+ overflow-x:hidden;
+}
+:root{--gold:#d7b875}
+#stars{
+ position:fixed;
+ inset:0;
+ width:100%;
+ height:100%;
+ z-index:-1;
+ pointer-events:none;
+}
+.cursor{
+ position:fixed;
+ width:12px;
+ height:12px;
+ border:1px solid var(--gold);
+ border-radius:50%;
+ pointer-events:none;
+ z-index:9999;
+ transform:translate(-50%,-50%);
+}
+nav{
+ width:88%;
+ margin:auto;
+ height:85px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+}
+.logo{color:var(--gold);letter-spacing:3px}
+nav a{color:white;text-decoration:none;margin-left:20px}
+.hero{
+ min-height:85vh;
+ width:88%;
+ max-width:1150px;
+ margin:auto;
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:50px;
+ align-items:center;
+}
+h1{
+ font-size:clamp(45px,7vw,80px);
+ line-height:1;
+ margin:25px 0;
+}
+h1 span{color:var(--gold)}
+.intro{color:#9ca8b8;line-height:1.8}
+.details{
+ margin-top:30px;
+ border-left:2px solid var(--gold);
+ padding-left:20px;
+ line-height:2.4;
+}
+.details strong{color:var(--gold)}
+.hero-photo{
+ padding:10px;
+ border:1px solid var(--gold);
+ border-radius:8px;
+ transform:rotate(2deg);
+ transition:.2s;
+}
+.hero-photo img{
+ width:100%;
+ height:500px;
+ object-fit:cover;
+ display:block;
+ border-radius:5px;
+}
+section{
+ width:88%;
+ max-width:1150px;
+ margin:100px auto;
+}
+h2{
+ font-size:40px;
+ margin-bottom:35px;
+}
+h2 span{color:var(--gold)}
+.gallery{
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:20px;
+}
+.card{
+ background:#111827;
+ padding:9px;
+ border:1px solid #ffffff20;
+ border-radius:8px;
+ transition:.3s;
+}
+.card:hover{
+ border-color:var(--gold);
+ box-shadow:0 15px 40px #d7b87530;
+}
+.card img{
+ width:100%;
+ height:320px;
+ object-fit:cover;
+ border-radius:5px;
+ display:block;
+}
+.caption{
+ padding:12px 5px;
+ color:var(--gold);
+ font-size:12px;
+}
+.reveal{
+ opacity:0;
+ transform:translateY(30px);
+ transition:1s;
+}
+.reveal.show{
+ opacity:1;
+ transform:translateY(0);
+}
+footer{
+ text-align:center;
+ padding:40px;
+ color:#9ca8b8;
+ border-top:1px solid #ffffff20;
+}
+@media(max-width:750px){
+ .hero{grid-template-columns:1fr;padding:50px 0}
+ .gallery{grid-template-columns:repeat(2,1fr)}
+ .hero-photo img{height:400px}
+}
+@media(max-width:450px){
+ .gallery{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="stars"></canvas>
+<div class="cursor"></div>
+
+<nav>
+ <div class="logo">SAZZAD.</div>
+ <div>
+  <a href="#home">HOME</a>
+  <a href="#about">ABOUT</a>
+  <a href="#gallery">GALLERY</a>
+ </div>
+</nav>
+
+<header class="hero" id="home">
+ <div class="reveal">
+  <p style="color:#d7b875;letter-spacing:5px">
+   WELCOME TO MY WORLD
+  </p>
+
+  <h1>KH. SAZZAD<br><span>HOSSAIN.</span></h1>
+
+  <p class="intro">
+   Welcome to my personal space.
+   A collection of my identity, photographs
+   and memorable moments.
+  </p>
+
+  <div class="details">
+   <p><strong>NAME:</strong> KH. SAZZAD HOSSAIN</p>
+   <p><strong>INSTITUTION:</strong> RAJSHAHI CANTONMENT PUBLIC SCHOOL AND COLLEGE</p>
+   <p><strong>ROLL:</strong> 194</p>
+   <p><strong>FORM:</strong> PALASH</p>
+  </div>
+ </div>
+
+ <div class="hero-photo reveal" id="heroPhoto">
+  <img src="profile.jpg" alt="Sazzad Profile">
+ </div>
+</header>
+
+<section id="about" class="reveal">
+ <h2>ABOUT <span>ME.</span></h2>
+ <p class="intro">
+  Every picture tells a story.
+  This is a collection of my memories and experiences.
+ </p>
+</section>
+
+<section id="gallery">
+ <h2 class="reveal">MY <span>GALLERY.</span></h2>
+
+ <div class="gallery">
+
+  <div class="card reveal">
+   <img src="photo2.jpg" alt="Photo 2">
+   <div class="caption">FRAME 02</div>
+  </div>
+
+  <div class="card reveal">
+   <img src="photo3.jpg" alt="Photo 3">
+   <div class="caption">FRAME 03</div>
+  </div>
+
+  <div class="card reveal">
+   <img src="photo4.jpg" alt="Photo 4">
+   <div class="caption">FRAME 04</div>
+  </div>
+
+  <div class="card reveal">
+   <img src="photo5.jpg" alt="Photo 5">
+   <div class="caption">FRAME 05</div>
+  </div>
+
+  <div class="card reveal">
+   <img src="photo6.jpg" alt="Photo 6">
+   <div class="caption">FRAME 06</div>
+  </div>
+
+  <div class="card reveal">
+   <img src="photo7.jpg" alt="Photo 7">
+   <div class="caption">FRAME 07</div>
+  </div>
+
+  <div class="card reveal">
+   <img src="photo8.jpg" alt="Photo 8">
+   <div class="caption">FRAME 08</div>
+  </div>
+
+ </div>
+</section>
+
+<footer>
+ KH. SAZZAD HOSSAIN<br><br>
+ PERSONAL WEBSITE · 2026
+</footer>
+
+<script>
+// Custom cursor
+const cursor=document.querySelector('.cursor');
+
+window.addEventListener('mousemove',e=>{
+ cursor.style.left=e.clientX+'px';
+ cursor.style.top=e.clientY+'px';
+});
+
+// Scroll animation
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add('show');
+  }
+ });
+},{threshold:.15});
+
+document.querySelectorAll('.reveal').forEach(el=>{
+ observer.observe(el);
+});
+
+// 3D profile animation
+const photo=document.getElementById('heroPhoto');
+
+photo.addEventListener('mousemove',e=>{
+ const r=photo.getBoundingClientRect();
+ const x=(e.clientX-r.left)/r.width;
+ const y=(e.clientY-r.top)/r.height;
+
+ photo.style.transform=
+ `rotateY(${(x-.5)*15}deg)
+ rotateX(${(.5-y)*15}deg)`;
+});
+
+photo.addEventListener('mouseleave',()=>{
+ photo.style.transform='rotate(2deg)';
+});
+
+// Particle animation
+const canvas=document.getElementById('stars');
+const ctx=canvas.getContext('2d');
+
+let w,h,particles=[];
+
+function resize(){
+ w=canvas.width=innerWidth;
+ h=canvas.height=innerHeight;
+
+ particles=Array.from({length:70},()=>({
+  x:Math.random()*w,
+  y:Math.random()*h,
+  vx:(Math.random()-.5)*.5,
+  vy:(Math.random()-.5)*.5
+ }));
+}
+
+resize();
+window.addEventListener('resize',resize);
+
+function animate(){
+ ctx.clearRect(0,0,w,h);
+
+ particles.forEach(p=>{
+  p.x+=p.vx;
+  p.y+=p.vy;
+
+  if(p.x<0||p.x>w)p.vx*=-1;
+  if(p.y<0||p.y>h)p.vy*=-1;
+
+  ctx.beginPath();
+  ctx.arc(p.x,p.y,1.5,0,Math.PI*2);
+  ctx.fillStyle='#d7b875';
+  ctx.fill();
+ });
+
+ requestAnimationFrame(animate);
+}
+animate();
+</script>
+
+</body>
+</html>
